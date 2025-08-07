@@ -1,0 +1,5 @@
+data/raw/call_data.csv
+envi/
+.dvc/store/
+__pycache__/
+*.pyc
