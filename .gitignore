@@ -1,5 +1,6 @@
 data/raw/call_data.csv
-envi/
+envi2/
 .dvc/store/
 __pycache__/
 *.pyc
+.vscode/

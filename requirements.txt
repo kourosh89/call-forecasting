@@ -1,0 +1,9 @@
+pandas
+numpy
+matplotlib
+xgboost
+dvc
+mlflow
+scikit-learn
+jupyter
+ipykernel
