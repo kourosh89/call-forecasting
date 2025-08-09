@@ -1,0 +1,18 @@
+schema: '2.0'
+stages:
+  preprocess_calls:
+    cmd: python scripts/preprocess.py
+    deps:
+    - path: data/raw/call_data.csv
+      hash: md5
+      md5: 7630f3eb254f7d746d01e3657573812d
+      size: 1035160
+    - path: scripts/preprocess.py
+      hash: md5
+      md5: 7d8601451103290e1325da2fb4b108af
+      size: 1031
+    outs:
+    - path: data/processed/processed_calls.csv
+      hash: md5
+      md5: d1b01493440f6499e8bed78ed3e91f5b
+      size: 3157735

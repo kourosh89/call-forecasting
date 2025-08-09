@@ -4,3 +4,4 @@ envi2/
 __pycache__/
 *.pyc
 .vscode/
+data/processed/

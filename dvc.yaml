@@ -1,0 +1,8 @@
+stages:
+  preprocess_calls:
+    cmd: python scripts/preprocess.py
+    deps:
+    - data/raw/call_data.csv
+    - scripts/preprocess.py
+    outs:
+    - data/processed/processed_calls.csv
