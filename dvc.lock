@@ -16,3 +16,23 @@ stages:
       hash: md5
       md5: d1b01493440f6499e8bed78ed3e91f5b
       size: 3157735
+  train_best:
+    cmd: python scripts/train.py
+    deps:
+    - path: data/processed/processed_calls.csv
+      hash: md5
+      md5: d1b01493440f6499e8bed78ed3e91f5b
+      size: 3157735
+    - path: scripts/train.py
+      hash: md5
+      md5: 43852d00a12c164025039ea99d2b76e2
+      size: 1567
+    outs:
+    - path: metrics/best_metrics.json
+      hash: md5
+      md5: f41264a989535d8353c9e642c543e00e
+      size: 50
+    - path: models/best_xgb.pkl
+      hash: md5
+      md5: 61a2b2a645b99a6515e4ae6f57ebc0a7
+      size: 1393065

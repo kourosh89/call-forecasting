@@ -1,4 +1,6 @@
 [core]
-    remote = local_remote
+    remote = s3remote
 ['remote "local_remote"']
     url = E:\MLOPS2\.dvc\store
+['remote "s3remote"']
+    url = s3://call-forecasting-673913861723-ca-central-1/dvc
