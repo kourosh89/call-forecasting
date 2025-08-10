@@ -6,3 +6,13 @@ stages:
     - scripts/preprocess.py
     outs:
     - data/processed/processed_calls.csv
+  train_best:
+    cmd: best_metrics.json python scripts\train.py
+    deps:
+    - data\processed\processed_calls.csv
+    - scripts\train.py
+    outs:
+    - models\best_xgb.pkl
+    metrics:
+    - metrics:
+        cache: false
